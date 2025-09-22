@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscription Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e8f3f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 500px;
+      overflow: hidden;
+    }
+
+    .card-header {
+      padding: 20px;
+    }
+
+    .card-header h2 {
+      color: #2b9c92;
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .card-header p.guarantee {
+      color: #8dc63f;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .card-header p.description {
+      color: #777;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .card-body {
+      display: flex;
+      background: #42b8bd;
+      color: white;
+      padding: 20px;
+    }
+
+    .subscription {
+      flex: 1;
+      padding-right: 20px;
+    }
+
+    .subscription h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .subscription .price {
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .subscription p {
+      margin: 8px 0;
+      font-size: 14px;
+    }
+
+    .subscription button {
+      background: #b7e445;
+      color: #333;
+      font-weight: bold;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 15px;
+      width: 100%;
+    }
+
+    .subscription button:hover {
+      background: #a5d63d;
+    }
+
+    .why-us {
+      flex: 1;
+      font-size: 14px;
+    }
+
+    .why-us h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .why-us ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .why-us ul li {
+      margin-bottom: 6px;
+      color: #d8f2f2;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>Join our community</h2>
+      <p class="guarantee">30-day, hassle-free money back guarantee</p>
+      <p class="description">
+        Gain access to our full library of tutorials along with expert code reviews. 
+        Perfect for any developers who are serious about honing their skills.
+      </p>
+    </div>
+    <div class="card-body">
+      <div class="subscription">
+        <h3>Monthly Subscription</h3>
+        <div class="price">$29 <span style="font-size:16px;font-weight:normal;">per month</span></div>
+        <p>Full access for less than $1 a day</p>
+        <button>Sign Up</button>
+      </div>
+      <div class="why-us">
+        <h3>Why Us</h3>
+        <ul>
+          <li>Tutorials by industry experts</li>
+          <li>Peer & expert code review</li>
+          <li>Coding exercises</li>
+          <li>Access to our GitHub repos</li>
+          <li>Community forum</li>
+          <li>Flashcard decks</li>
+          <li>New videos every week</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
